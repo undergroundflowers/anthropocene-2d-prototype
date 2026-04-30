@@ -7,7 +7,7 @@ name: deploy to github pages
 
 on:
   push:
-    branches: [v2-stylist, main]
+    branches: [v3-2d-catalogue, v2-stylist, main]
   workflow_dispatch:
 
 permissions:
